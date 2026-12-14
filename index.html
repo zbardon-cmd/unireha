@@ -34,7 +34,7 @@ header .top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);ali
 .slides{position:relative;aspect-ratio:390/185;max-height:230px;justify-self:end;width:100%;max-width:485px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 18%);mask-image:linear-gradient(90deg,transparent,#000 18%)}
 .slides img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity 1.2s}
 .slides img.on{opacity:1}
-@media(max-width:700px){header .top{grid-template-columns:minmax(0,1fr)}.slides{display:none}}
+@media(max-width:700px){header .top{grid-template-columns:minmax(0,1fr);gap:4px}.brand{justify-content:center;padding-bottom:4px}.slides{justify-self:stretch;max-width:none;max-height:none;-webkit-mask-image:none;mask-image:none;border-radius:var(--r);overflow:hidden;margin-bottom:12px;box-shadow:var(--sh)}body{background:linear-gradient(#fff 0,#fff 200px,var(--gl) 200px)}}
 
 /* navigácia */
 .navbar{display:flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:6px;box-shadow:var(--sh);margin-top:4px}
