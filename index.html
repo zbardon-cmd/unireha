@@ -79,12 +79,12 @@ ul.list{padding-left:20px;margin:0 0 14px}ul.list li{margin:6px 0}ul.list li::ma
 .pick{display:grid;gap:14px}
 .pick>a{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:4px 16px;text-decoration:none;background:linear-gradient(135deg,#4a6e64,#35534a);border-radius:var(--r);padding:22px 24px;color:#fff;transition:transform .15s,box-shadow .15s}
 .pick>a:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(53,83,74,.25);color:#fff}
-.pick b{font:400 30px/1.1 Marcellus,serif}
-.pick span{grid-column:1;font-size:15px;color:#eef6f2}
-.pick i{grid-row:1/3;grid-column:2;font-style:normal;font-weight:800;font-size:15px;background:#fff;color:#35534a;border-radius:99px;padding:8px 14px;white-space:nowrap}
-.pick .alt{font-size:14.5px;color:var(--mut);margin:4px 2px 0}
+.pick>a b{font:400 30px/1.1 Marcellus,serif}
+.pick>a span{grid-column:1;font-size:15px;color:#eef6f2}
+.pick>a i{grid-row:1/3;grid-column:2;font-style:normal;font-weight:800;font-size:15px;background:#fff;color:#35534a;border-radius:99px;padding:8px 14px;white-space:nowrap}
+.pick .alt{display:grid;gap:6px;margin:6px 2px 0;font-size:15.5px}.pick .alt span{color:var(--mut)}.pick .alt a{display:flex;gap:10px;align-items:baseline;font-weight:800;white-space:nowrap;text-decoration:none;color:var(--gd)}.pick .alt a:hover{text-decoration:underline}.pick .alt em{font-style:normal;font-weight:600;color:var(--mut);min-width:4.5em}
 @media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:420px){.pick>a{grid-template-columns:minmax(0,1fr)}.pick i{grid-row:auto;grid-column:1;justify-self:start;margin-top:8px}}
+@media(max-width:420px){.pick>a{grid-template-columns:minmax(0,1fr)}.pick>a i{grid-row:auto;grid-column:1;justify-self:start;margin-top:8px}}
 
 .about{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,.8fr);gap:var(--gap);align-items:start}
 .callout{border-left:4px solid var(--sage);background:var(--gl);border-radius:0 var(--r) var(--r) 0;padding:16px 20px;margin-top:8px}
@@ -199,7 +199,10 @@ footer{padding:24px 0 34px;font-size:14px;color:var(--mut);text-align:center}
       <h2 style="margin:0 0 2px;font-size:24px">Vyberte si pobočku</h2>
       <a href="#krupina"><b>Krupina</b><span>Štefánikova 1, budova Poliinvest, 3. poschodie</span><i>Vstúpiť →</i></a>
       <a href="#zvolen"><b>Zvolen</b><span>Štúrova 2, 960 01 Zvolen</span><i>Vstúpiť →</i></a>
-      <p class="alt">Radšej telefonicky? Krupina <a href="tel:+421948124617"><b>0948 124 617</b></a>, Zvolen <a href="tel:+421902424620"><b>0902 424 620</b></a>, alebo píšte na <a href="mailto:unireha@gmail.com">unireha@gmail.com</a>.</p>
+      <div class="alt"><span>Radšej telefonicky alebo e-mailom?</span>
+        <a href="tel:+421948124617"><em>Krupina</em> 0948 124 617</a>
+        <a href="tel:+421902424620"><em>Zvolen</em> 0902 424 620</a>
+        <a href="mailto:unireha@gmail.com"><em>E-mail</em> unireha@gmail.com</a></div>
     </div>
   </div>
 
