@@ -224,7 +224,7 @@ footer{padding:24px 0 34px;font-size:14px;color:var(--mut);text-align:center}
     <div class="pick">
       <h2 style="margin:0 0 2px;font-size:24px">Vyberte si pobočku</h2>
       <a href="#krupina"><b>Krupina</b><span>Štefánikova 1, budova Poliinvest, 3. poschodie</span><i>Vstúpiť →</i></a>
-      <a href="#zvolen"><b>Zvolen</b><span>Štúrova 2, 960 01 Zvolen</span><i>Vstúpiť →</i></a>
+      <a href="#zvolen"><b>Zvolen</b><span>Tulská 6A, 960 01 Zvolen</span><i>Vstúpiť →</i></a>
       <div class="alt"><span>Radšej telefonicky alebo e-mailom?</span>
         <a href="tel:+421948124617"><em>Krupina</em> 0948 124 617</a>
         <a href="tel:+421902424620"><em>Zvolen</em> 0902 424 620</a>
@@ -331,7 +331,7 @@ footer{padding:24px 0 34px;font-size:14px;color:var(--mut);text-align:center}
   </div>
   <div class="br">
     <div class="card"><h3>Krupina</h3><p>Štefánikova 1, 963 01 Krupina<br>budova Poliinvest, 3. p.</p><p>Tel. <a href="tel:+421948124617">0948 124 617</a><br>Lekárka: Po, Ut 12:00–18:00, Pi 7:30–13:30<br>Fyzioterapia: Po – Pi od 7:00</p><div class="links"><a href="https://www.google.com/maps/search/?api=1&query=%C5%A0tef%C3%A1nikova%201%2C%20Krupina" target="_blank" rel="noopener">Mapa</a><a href="#krupina">Detail pobočky</a></div></div>
-    <div class="card"><h3>Zvolen</h3><p>Štúrova 2<br>960 01 Zvolen</p><p>Tel. <a href="tel:+421902424620">0902 424 620</a><br>Lekárka: St, Št 12:00–18:00<br>Fyzioterapia: Po, Ut, Št 7:00–15:30</p><div class="links"><a href="https://www.google.com/maps/search/?api=1&query=%C5%A0t%C3%BArova%202%2C%20Zvolen" target="_blank" rel="noopener">Mapa</a><a href="#zvolen">Detail pobočky</a></div></div>
+    <div class="card"><h3>Zvolen</h3><p>Tulská 6A, 960 01 Zvolen<br>parkovací dom Západ</p><p>Tel. <a href="tel:+421902424620">0902 424 620</a><br>Lekárka: St, Št 12:00–18:00<br>Fyzioterapia: Po, Ut, Št 7:00–15:30</p><div class="links"><a href="https://www.google.com/maps/search/?api=1&query=Tulsk%C3%A1%206A%2C%20Zvolen" target="_blank" rel="noopener">Mapa</a><a href="#zvolen">Detail pobočky</a></div></div>
   </div>
 </section>
 </main>
@@ -372,11 +372,11 @@ krupina:{name:'Krupina',adr:'Štefánikova 1, 963 01 Krupina',adr2:'budova Polii
  doc:[['Pondelok, utorok','12:00 – 18:00'],['Piatok','7:30 – 13:30']],
  fyz:[['Pondelok, streda','7:00 – 12:30, 13:00 – 16:30'],['Utorok, štvrtok','7:00 – 12:30, 13:00 – 15:30'],['Piatok','7:00 – 12:30, 13:00 – 13:30']],
  todo:['ktoré služby sa na pobočke poskytujú – ak nie všetky']},
-zvolen:{name:'Zvolen',adr:'Štúrova 2, 960 01 Zvolen',adr2:'',map:'Štúrova 2, Zvolen',
- tel:'0902 424 620',telh:'+421902424620',mail:null,team:null,
+zvolen:{name:'Zvolen',adr:'Tulská 6A, 960 01 Zvolen',adr2:'parkovací dom Západ',map:'Tulská 6A, Zvolen',
+ tel:'0902 424 620',telh:'+421902424620',mail:null,team:[['Mgr. Ingrid Andreanská','Tím pobočky Zvolen']],
  doc:[['Streda, štvrtok','12:00 – 18:00']],
  fyz:[['Pondelok, utorok, štvrtok','7:00 – 12:00, 12:30 – 15:30']],
- todo:['lekár a fyzioterapeuti na tejto pobočke','poschodie, parkovanie, ako nás nájdete','ktoré služby sa na pobočke poskytujú – ak nie všetky']}};
+ todo:['ktoré služby sa na pobočke poskytujú – ak nie všetky']}};
 const H=a=>a.map(([d,t])=>`<li><span>${d}</span><b>${t}</b></li>`).join('');
 const mapU=b=>`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(b.map)}`;
 
