@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Unireha – rehabilitácia Krupina a Zvolen</title>
-<meta name="description" content="Rehabilitácia, manipulačná liečba a akupunktúra v Krupine a vo Zvolene. Unireha s.r.o. – Harmónia pohybu a zdravia.">
+<meta name="description" content="Rehabilitácia a manipulačná liečba v Krupine a vo Zvolene. Unireha s.r.o. – Harmónia pohybu a zdravia.">
 <link rel="icon" href="znak.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Mulish:wght@400;600;700;800&display=swap" rel="stylesheet">
@@ -42,8 +42,8 @@ nav{display:flex;gap:2px;overflow-x:auto;flex:1;scrollbar-width:none}
 nav a{flex:none;text-decoration:none;color:var(--ink);padding:10px 14px;border-radius:10px;font-size:15.5px;font-weight:600;white-space:nowrap}
 nav a:hover{background:var(--gl);color:var(--gd)}
 nav a[aria-current=page]{background:var(--gm);color:var(--gd)}
-.navcta{flex:none;margin-left:auto}
-@media(max-width:820px){.navbar{flex-wrap:wrap}.navcta{width:100%;justify-content:center}}
+.navcta{flex:none;margin-left:auto;display:flex;flex-wrap:wrap;gap:6px}.navcta .btn{min-height:42px;padding:8px 14px;font-size:15px}
+@media(max-width:820px){.navbar{flex-wrap:wrap}.navcta{width:100%}.navcta .btn{flex:1 1 12em}}
 
 /* kontext pobočky */
 .ctx{display:flex;align-items:center;flex-wrap:wrap;gap:6px 12px;margin:14px 2px 0;font-size:15px;color:var(--mut)}
@@ -112,6 +112,8 @@ ul.list{padding-left:20px;margin:0 0 14px}ul.list li{margin:6px 0}ul.list li::ma
 dl.info{display:grid;grid-template-columns:minmax(0,7.5em) minmax(0,1fr);gap:10px 16px;margin:0}
 dl.info dt{color:var(--mut);font-size:15px}
 dl.info dd{margin:0;font-weight:700}
+.hh{font:700 15px/1.3 Mulish,sans-serif;color:var(--g);margin:16px 0 6px}.card h3+.hh{margin-top:4px}
+.hours{list-style:none;padding:0;margin:0}.hours li{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 16px;padding:8px 0;border-bottom:1px solid var(--line)}.hours li:last-child{border-bottom:0}.hours span{color:var(--mut)}.hours b{font-variant-numeric:tabular-nums}
 .todo{background:var(--dopb);border:1px dashed #d6a352;border-radius:var(--r);padding:clamp(18px,2.4vw,26px)}
 .todo h3{color:var(--dop)}
 .todo ul{margin:0;padding-left:20px}.todo li{margin:6px 0}
@@ -174,7 +176,7 @@ footer{padding:24px 0 34px;font-size:14px;color:var(--mut);text-align:center}
   </div>
   <div class="navbar">
     <nav id="nav" aria-label="Hlavné menu"></nav>
-    <a class="btn navcta" href="tel:+421948124617"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>Objednať sa: 0948 124 617</a>
+    <div class="navcta"><a class="btn" href="tel:+421948124617"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>Krupina 0948 124 617</a><a class="btn" href="tel:+421902424620"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>Zvolen 0902 424 620</a></div>
   </div>
   <div class="ctx" id="cur" aria-live="polite"></div>
 </header>
@@ -184,9 +186,9 @@ footer{padding:24px 0 34px;font-size:14px;color:var(--mut);text-align:center}
 <section class="view" id="v-uvod">
   <div class="panel hero">
     <div>
-      <span class="eyebrow">Rehabilitácia · Manipulačná medicína · Akupunktúra</span>
+      <span class="eyebrow">Rehabilitácia · Manipulačná medicína · Fyzioterapia</span>
       <h1>Liečba bolesti a pohybových porúch v Krupine a vo Zvolene</h1>
-      <p class="lead">Centrum pre ambulantnú liečbu pohybových porúch a bolestí, vedené špecialistom v odbore rehabilitačnej a manipulačnej medicíny a akupunktúry.</p>
+      <p class="lead">Centrum pre ambulantnú liečbu pohybových porúch a bolestí, vedené špecialistom v odbore rehabilitačnej a manipulačnej medicíny.</p>
       <ul class="keys">
         <li>Presná diagnóza a individuálny rehabilitačný plán</li>
         <li>Bolesti chrbtice, kĺbov, svalov a poúrazové stavy</li>
@@ -197,7 +199,7 @@ footer{padding:24px 0 34px;font-size:14px;color:var(--mut);text-align:center}
       <h2 style="margin:0 0 2px;font-size:24px">Vyberte si pobočku</h2>
       <a href="#krupina"><b>Krupina</b><span>Štefánikova 1, budova Poliinvest, 3. poschodie</span><i>Vstúpiť →</i></a>
       <a href="#zvolen"><b>Zvolen</b><span>Štúrova 2, 960 01 Zvolen</span><i>Vstúpiť →</i></a>
-      <p class="alt">Radšej telefonicky? Volajte <a href="tel:+421948124617"><b>0948 124 617</b></a> alebo píšte na <a href="mailto:unireha@gmail.com">unireha@gmail.com</a>.</p>
+      <p class="alt">Radšej telefonicky? Krupina <a href="tel:+421948124617"><b>0948 124 617</b></a>, Zvolen <a href="tel:+421902424620"><b>0902 424 620</b></a>, alebo píšte na <a href="mailto:unireha@gmail.com">unireha@gmail.com</a>.</p>
     </div>
   </div>
 
@@ -206,13 +208,12 @@ footer{padding:24px 0 34px;font-size:14px;color:var(--mut);text-align:center}
       <h2>Vitajte na mieste, kde pomôžeme vášmu zdraviu</h2>
       <p>Podľa svetových lekárskych štatistík má väčšina ľudskej populácie problémy, ktoré sa dajú liečiť na pracoviskách rehabilitácie a alternatívnej medicíny. Keď sa neliečia, mnohokrát sa menia na trvalé zdravotné komplikácie.</p>
       <p>Rehabilitácia a jej nové metódy upravia pohybový aparát, ovplyvnia bolesť, zlepšia pohybové a koordinačné schopnosti aj kvalitu života.</p>
-      <p>UNIREHA s.r.o. má centrum pre ambulantnú liečbu pohybových porúch a bolestí, vedené špecialistom v odbore rehabilitačnej a manipulačnej medicíny a akupunktúry. Ponúkame stanovenie presnej diagnózy a cielenú komplexnú terapiu s ohľadom na prevenciu recidív.</p>
-      <p>Špecializujeme sa na bolesti chrbtice, kĺbov a svalového systému a na liečbu poúrazových stavov. Akupunktúra sa najviac uplatňuje pri niektorých bolestivých stavoch, alergiách a tzv. civilizačných ochoreniach a má veľké uplatnenie v prevencii.</p>
+      <p>UNIREHA s.r.o. má centrum pre ambulantnú liečbu pohybových porúch a bolestí, vedené špecialistom v odbore rehabilitačnej a manipulačnej medicíny. Ponúkame stanovenie presnej diagnózy a cielenú komplexnú terapiu s ohľadom na prevenciu recidív.</p>
+      <p>Špecializujeme sa na bolesti chrbtice, kĺbov a svalového systému a na liečbu poúrazových stavov.</p>
       <div class="callout"><p><b>Vážení pacienti,</b> ak vás alebo vašich blízkych trápia bolesti chrbtice a končatín, reumatické ochorenie, porucha hybnosti, ochrnutie či tŕpnutie končatín, chronická únava alebo ťažkosti po úraze či operácii, radi vás privítame v našom zariadení.</p></div>
     </div>
     <figure class="fig">
-      <img src="postavy.jpg" alt="Akupunktúrne modely ľudského tela" width="326" height="459">
-      <figcaption>Akupunktúra ako súčasť liečby bolesti. <a href="#akupunktura">Ako funguje →</a></figcaption>
+      <img src="postavy.jpg" alt="Modely ľudského tela" width="326" height="459">
     </figure>
   </div>
 
@@ -268,33 +269,6 @@ footer{padding:24px 0 34px;font-size:14px;color:var(--mut);text-align:center}
   <div class="proc" id="proc"></div>
 </div></section>
 
-<!-- AKUPUNKTÚRA -->
-<section class="view" id="v-akupunktura"><div class="panel cols">
-  <div>
-    <span class="eyebrow">Akupunktúra</span>
-    <h1>Jedna z najstarších metód tradičnej čínskej medicíny</h1>
-    <p class="lead">Jej podstata spočíva v stimulácii akupunktúrnych bodov a meridiánov vpichom špeciálnych tenkých ihiel.</p>
-    <p>Akupunktúra upravuje a usmerňuje priebeh životných dejov. Svojím protibolestivým, protizápalovým, posilňujúcim a regulačným pôsobením priaznivo pôsobí aj na ochorenia, pri ktorých konvenčná medicína často zlyháva, a pomáha aj vtedy, keď pacient nemôže užívať lieky pre precitlivenosť alebo poruchu vnútorných orgánov.</p>
-    <p>Akupunktúrne body majú vnútornú spojitosť s orgánmi, tkanivami a funkciami organizmu. Pri ich poruchách bývajú body citlivé na tlak a ich podráždením možno liečebne pôsobiť na príslušný orgán aj na celý organizmus.</p>
-    <p>V našom zariadení ju uplatňujeme predovšetkým pri akútnej alebo chronickej bolesti, najmä pohybového aparátu, ale aj pri bolestiach hlavy a migréne.</p>
-  </div>
-  <div style="display:grid;gap:18px;align-content:start">
-    <div class="card">
-      <h3>V našom zariadení liečime</h3>
-      <ul class="list">
-        <li>aplikovaním ihiel a polydioxanónových vlákien so stimulačným účinkom cca 90–120 dní</li>
-        <li>bolesti hlavy a migrény</li>
-        <li>bolesti celej chrbtice, bolesti a tŕpnutie rúk, bolesti nôh a chodidiel</li>
-        <li>ochorenia chrbtice, jej kĺbov, svalov a šliach, neuralgie</li>
-        <li>poúrazové stavy a opuchy</li>
-      </ul>
-      <p class="note">Liečba je nadštandardná a hradí sa priamou platbou podľa platného cenníka.</p>
-      <div class="btns"><a class="btn" href="tel:+421948124617">Objednať sa</a><a class="btn o" href="#cennik">Cenník</a></div>
-    </div>
-    <figure class="fig" style="max-width:300px"><img src="postavy.jpg" alt="Akupunktúrne modely ľudského tela" width="326" height="459"></figure>
-  </div>
-</div></section>
-
 <!-- CENNÍK -->
 <section class="view" id="v-cennik"><div class="panel">
   <span class="eyebrow">Cenník výkonov</span>
@@ -313,20 +287,20 @@ footer{padding:24px 0 34px;font-size:14px;color:var(--mut);text-align:center}
   <div class="main">
     <h2 id="ord">Objednajte sa k nám</h2>
     <p>Máte záujem o naše služby, chcete nás navštíviť alebo si rezervovať termín? Zavolajte nám alebo napíšte e-mail.</p>
-    <div class="btns"><a class="btn w" href="tel:+421948124617">0948 124 617</a><a class="btn w" href="mailto:unireha@gmail.com">unireha@gmail.com</a></div>
+    <div class="btns"><a class="btn w" href="tel:+421948124617">Krupina 0948 124 617</a><a class="btn w" href="tel:+421902424620">Zvolen 0902 424 620</a><a class="btn w" href="mailto:unireha@gmail.com">unireha@gmail.com</a></div>
     <div class="ins"><span>Zmluvné zdravotné poisťovne</span><div><img src="logo_vzp.png" alt="Všeobecná zdravotná poisťovňa"><img src="logo_dovera.png" alt="Dôvera"><img src="logo_union.png" alt="Union"></div></div>
   </div>
   <div class="br">
-    <div class="card"><h3>Krupina</h3><p>Štefánikova 1, 963 01 Krupina<br>budova Poliinvest, 3. p.</p><p>Ordinačné hodiny: <span class="dop">doplniť</span></p><div class="links"><a href="https://www.google.com/maps/search/?api=1&query=%C5%A0tef%C3%A1nikova%201%2C%20Krupina" target="_blank" rel="noopener">Mapa</a><a href="#krupina">Detail pobočky</a></div></div>
-    <div class="card"><h3>Zvolen</h3><p>Štúrova 2<br>960 01 Zvolen</p><p>Ordinačné hodiny: <span class="dop">doplniť</span></p><div class="links"><a href="https://www.google.com/maps/search/?api=1&query=%C5%A0t%C3%BArova%202%2C%20Zvolen" target="_blank" rel="noopener">Mapa</a><a href="#zvolen">Detail pobočky</a></div></div>
+    <div class="card"><h3>Krupina</h3><p>Štefánikova 1, 963 01 Krupina<br>budova Poliinvest, 3. p.</p><p>Tel. <a href="tel:+421948124617">0948 124 617</a><br>Lekárka: Po, Ut 12:00–18:00, Pi 7:30–13:30<br>Fyzioterapia: Po – Pi od 7:00</p><div class="links"><a href="https://www.google.com/maps/search/?api=1&query=%C5%A0tef%C3%A1nikova%201%2C%20Krupina" target="_blank" rel="noopener">Mapa</a><a href="#krupina">Detail pobočky</a></div></div>
+    <div class="card"><h3>Zvolen</h3><p>Štúrova 2<br>960 01 Zvolen</p><p>Tel. <a href="tel:+421902424620">0902 424 620</a><br>Lekárka: St, Št 12:00–18:00<br>Fyzioterapia: Po, Ut, Št 7:00–15:30</p><div class="links"><a href="https://www.google.com/maps/search/?api=1&query=%C5%A0t%C3%BArova%202%2C%20Zvolen" target="_blank" rel="noopener">Mapa</a><a href="#zvolen">Detail pobočky</a></div></div>
   </div>
 </section>
 </main>
-<footer class="wrap">© UNIREHA s.r.o. · Rehabilitácia, manipulačná medicína a akupunktúra · Krupina a Zvolen</footer>
+<footer class="wrap">© UNIREHA s.r.o. · Rehabilitácia a manipulačná medicína · Krupina a Zvolen</footer>
 
 <script>
 {
-const svc=[['Liečebný telocvik','liecba'],['Elektroliečba','liecba'],['Magnetoterapia','liecba'],['Ultrazvuk','liecba'],['Zábaly','liecba'],['Laseroterapia','liecba'],['Akupunktúra','akupunktura'],['Masáže','cennik'],['Svetloliečba','liecba'],['Teploliečba','liecba'],['Trakcia','liecba'],['Manipulačné techniky','liecba']];
+const svc=[['Liečebný telocvik','liecba'],['Elektroliečba','liecba'],['Magnetoterapia','liecba'],['Ultrazvuk','liecba'],['Zábaly','liecba'],['Laseroterapia','liecba'],['Masáže','cennik'],['Svetloliečba','liecba'],['Teploliečba','liecba'],['Trakcia','liecba'],['Manipulačné techniky','liecba']];
 document.getElementById('svc').innerHTML=svc.map(([s,h])=>`<li><a href="#${h}">${s}</a></li>`).join('');
 
 const proc=[
@@ -336,7 +310,7 @@ const proc=[
 ['Teploliečba','Termoterapia pôsobí na organizmus tepelnými podnetmi. Nosičom tepla môže byť pevná, tekutá alebo plynná látka. U nás používame lávové kamene, Lavaterm aj peloid (rašelinu). Nahriate tkanivá sa lepšie prekrvia, uvoľnia a zmierni sa ich bolestivosť.'],
 ['Magnetoterapia','Využíva priaznivý vplyv elektromagnetického poľa na organizmus, má výrazný regeneračný a analgetický efekt a zlepšuje prekrvenie a výživu postihnutého miesta. Je vhodná pri chronických bolestiach pohybového ústrojenstva, osteoporóze, opuchoch, reumatických bolestiach a poúrazových stavoch, urýchľuje aj hojenie zlomenín. Nepodáva sa tehotným, ľuďom s kardiostimulátorom a pri zhubných nádoroch s metastázami.'],
 ['Ultrazvuková terapia','Ultrazvuk pôsobí mechanickým vlnením (mikromasáž, kmitočet 1 alebo 3 MHz). V tkanivách, hlavne vo svalstve, vyvoláva prehriatie, ktoré zmierňuje napätie svalov a uvoľňuje bolesť. Pôsobí na všetky štruktúry okrem kostí.'],
-['Akupunktúra a blokády bolestivých bodov anestetikami','Reflexná terapia. Podrobnosti nájdete na stránke <a href="#akupunktura">Akupunktúra</a>.'],
+['Blokády bolestivých bodov anestetikami','Reflexná terapia.'],
 ['Laseroterapia a liečba polarizovaným svetlom','Laser patrí medzi procedúry svetloliečby. Využíva biostimulačný efekt lúča, ktorý urýchľuje regeneráciu tkanív a aktivuje činnosť buniek. Indikuje sa hlavne pri ochoreniach svalov, kostí, kĺbov a šliach. Vlnová dĺžka lúča je 810 nm. Pri poruchách pohybového aparátu a poraneniach využívame aj výkonné polarizované polychrómne svetlo – Biolampu II.']];
 const pr=document.getElementById('proc');
 pr.innerHTML=proc.map(([t,d])=>`<details><summary>${t}</summary><div class="body"><p>${d}</p></div></details>`).join('');
@@ -353,33 +327,39 @@ const br={
 krupina:{name:'Krupina',adr:'Štefánikova 1, 963 01 Krupina',adr2:'budova Poliinvest, 3. poschodie',map:'Štefánikova 1, Krupina',
  tel:'0948 124 617',telh:'+421948124617',mail:'unireha@gmail.com',
  team:[['MUDr. Božena Čunderlíková','Lekárka, rehabilitácia a protetika'],['Mgr. Hanka Valachová','Vedúca rehabilitácie, fyzioterapeutka'],['Mária Roganská','Rehabilitácia a cvičenia']],
- todo:['nové otváracie hodiny','ktoré služby sa na pobočke poskytujú – ak nie všetky'],
- old:'Pôvodne na webe: Po, St, Pi 8:00–14:00 (ambulancia lekára Po, Ut 12:30–18:00, Pi 8:00–12:00; rehabilitácia denne 7:30–14:00).'},
-zvolen:{name:'Zvolen',adr:'Štúrova 2, 960 01 Zvolen',adr2:'',map:'Štúrova 2, Zvolen',tel:null,mail:null,team:null,
- todo:['nové otváracie hodiny','lekár a fyzioterapeuti na tejto pobočke','poschodie, parkovanie, ako nás nájdete','ktoré služby sa na pobočke poskytujú – ak nie všetky'],
- old:'Pôvodne na webe: Ut, Št 8:00–14:00.'}};
+ doc:[['Pondelok, utorok','12:00 – 18:00'],['Piatok','7:30 – 13:30']],
+ fyz:[['Pondelok, streda','7:00 – 12:30, 13:00 – 16:30'],['Utorok, štvrtok','7:00 – 12:30, 13:00 – 15:30'],['Piatok','7:00 – 12:30, 13:00 – 13:30']],
+ todo:['ktoré služby sa na pobočke poskytujú – ak nie všetky']},
+zvolen:{name:'Zvolen',adr:'Štúrova 2, 960 01 Zvolen',adr2:'',map:'Štúrova 2, Zvolen',
+ tel:'0902 424 620',telh:'+421902424620',mail:null,team:null,
+ doc:[['Streda, štvrtok','12:00 – 18:00']],
+ fyz:[['Pondelok, utorok, štvrtok','7:00 – 12:00, 12:30 – 15:30']],
+ todo:['lekár a fyzioterapeuti na tejto pobočke','poschodie, parkovanie, ako nás nájdete','ktoré služby sa na pobočke poskytujú – ak nie všetky']}};
+const H=a=>a.map(([d,t])=>`<li><span>${d}</span><b>${t}</b></li>`).join('');
 const mapU=b=>`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(b.map)}`;
 
 const T=b=>`<div class="bhero">
  <div><span class="eyebrow" style="color:#d7e7e0">Pobočka</span><h1>Unireha ${b.name}</h1><p>${b.adr}${b.adr2?', '+b.adr2:''}</p></div>
- <div class="btns">${b.tel?`<a class="btn w" href="tel:${b.telh}">Zavolať ${b.tel}</a>`:`<a class="btn w" href="tel:+421948124617">Zavolať 0948 124 617</a>`}<a class="btn w" href="${mapU(b)}" target="_blank" rel="noopener">Mapa</a></div>
+ <div class="btns">${b.tel?`<a class="btn w" href="tel:${b.telh}">Zavolať ${b.tel}</a>`:''}<a class="btn w" href="${mapU(b)}" target="_blank" rel="noopener">Mapa</a></div>
 </div>
 <div class="cols">
  <div class="card"><h3>Kontakt</h3><dl class="info">
   <dt>Adresa</dt><dd>${b.adr}${b.adr2?'<br>'+b.adr2:''}</dd>
-  ${b.tel?`<dt>Telefón</dt><dd><a href="tel:${b.telh}">${b.tel}</a></dd>`:`<dt>Objednanie</dt><dd><a href="tel:+421948124617">0948 124 617</a> <span class="dop">overiť pre Zvolen</span></dd>`}
+  <dt>Telefón</dt><dd><a href="tel:${b.telh}">${b.tel}</a></dd>
   ${b.mail?`<dt>E-mail</dt><dd><a href="mailto:${b.mail}">${b.mail}</a></dd>`:`<dt>E-mail</dt><dd><a href="mailto:unireha@gmail.com">unireha@gmail.com</a> <span class="dop">overiť pre Zvolen</span></dd>`}
  </dl>
  ${b.team?`<h3 style="margin-top:22px">Náš tím</h3><dl class="info">${b.team.map(([n,r])=>`<dt>${r}</dt><dd>${n}</dd>`).join('')}</dl>`:''}</div>
- <div class="todo"><h3>Doplníme</h3><ul>${b.todo.map(t=>`<li>${D(t)}</li>`).join('')}</ul>
-  <p class="note" style="margin:14px 0 0">${b.old}</p></div>
+ <div class="card"><h3>Ordinačné hodiny</h3>
+  <h4 class="hh">Lekárka</h4><ul class="hours">${H(b.doc)}</ul>
+  <h4 class="hh">Fyzioterapia</h4><ul class="hours">${H(b.fyz)}</ul></div>
 </div>
+<div class="todo" style="margin-top:var(--gap)"><h3>Doplníme</h3><ul>${b.todo.map(t=>`<li>${D(t)}</li>`).join('')}</ul></div>
 <div class="quick">
  <a class="btn o" href="#sluzby">Naše služby</a><a class="btn o" href="#liecba">Liečebné postupy</a><a class="btn o" href="#cennik">Cenník</a>
 </div>
 <p class="note" style="margin-top:20px">Na vyšetrenie si prineste odporúčanie lekára a výmenný lístok; pacienti bez výmenného lístka sú vedení ako samoplatcovia.</p>`;
 
-const menu=[['uvod','Úvod'],['krupina','Krupina'],['zvolen','Zvolen'],['sluzby','Naše služby'],['liecba','Liečebné postupy'],['akupunktura','Akupunktúra'],['cennik','Cenník']];
+const menu=[['uvod','Úvod'],['krupina','Krupina'],['zvolen','Zvolen'],['sluzby','Naše služby'],['liecba','Liečebné postupy'],['cennik','Cenník']];
 const nav=document.getElementById('nav');
 nav.innerHTML=menu.map(([id,t])=>`<a href="#${id}" data-id="${id}">${t}</a>`).join('');
 const cur=document.getElementById('cur');
