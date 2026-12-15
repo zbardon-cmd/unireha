@@ -3,9 +3,18 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Unireha – rehabilitácia Krupina a Zvolen</title>
-<meta name="description" content="Rehabilitácia a manipulačná liečba v Krupine a vo Zvolene. Unireha s.r.o. – Harmónia pohybu a zdravia.">
+<title>Unireha – rehabilitácia a fyzioterapia Krupina a Zvolen</title>
+<meta name="description" content="Rehabilitačná ambulancia Unireha v Krupine a vo Zvolene: fyzioterapia, liečebný telocvik, elektroliečba, laser, rázová vlna ShockWave a Limfa Therapy. Ordinačné hodiny, cenník a kontakty.">
+<link rel="canonical" href="https://zbardon-cmd.github.io/unireha/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="sk_SK">
+<meta property="og:site_name" content="Unireha">
+<meta property="og:title" content="Unireha – rehabilitácia a fyzioterapia Krupina a Zvolen">
+<meta property="og:description" content="Rehabilitačná ambulancia v Krupine a vo Zvolene. Ordinačné hodiny, služby, cenník a kontakty.">
+<meta property="og:url" content="https://zbardon-cmd.github.io/unireha/">
+<meta property="og:image" content="https://zbardon-cmd.github.io/unireha/header_1.jpg">
 <link rel="icon" href="znak.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "MedicalOrganization", "@id": "https://zbardon-cmd.github.io/unireha/#org", "name": "Unireha s.r.o.", "slogan": "Harmónia pohybu a zdravia", "url": "https://zbardon-cmd.github.io/unireha/", "logo": "https://zbardon-cmd.github.io/unireha/znak.png", "department": [{"@type": ["MedicalClinic", "LocalBusiness"], "@id": "https://zbardon-cmd.github.io/unireha/krupina/#pobocka", "name": "Unireha Krupina – rehabilitačná ambulancia", "url": "https://zbardon-cmd.github.io/unireha/krupina/", "telephone": "+421948124617", "email": "unireha@gmail.com", "image": "https://zbardon-cmd.github.io/unireha/header_1.jpg", "address": {"@type": "PostalAddress", "streetAddress": "Štefánikova 1 (budova Poliinvest, 3. poschodie)", "addressLocality": "Krupina", "postalCode": "963 01", "addressCountry": "SK"}, "geo": {"@type": "GeoCoordinates", "latitude": 48.351676, "longitude": 19.068134}, "medicalSpecialty": "PhysicalTherapy", "areaServed": "Krupina", "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday"], "opens": "07:00", "closes": "18:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": "Wednesday", "opens": "07:00", "closes": "12:30"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": "Wednesday", "opens": "13:00", "closes": "16:30"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": "Thursday", "opens": "07:00", "closes": "12:30"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": "Thursday", "opens": "13:00", "closes": "15:30"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": "Friday", "opens": "07:00", "closes": "13:30"}]}, {"@type": ["MedicalClinic", "LocalBusiness"], "@id": "https://zbardon-cmd.github.io/unireha/zvolen/#pobocka", "name": "Unireha Zvolen – rehabilitačná ambulancia", "url": "https://zbardon-cmd.github.io/unireha/zvolen/", "telephone": "+421902424620", "image": "https://zbardon-cmd.github.io/unireha/header_1.jpg", "address": {"@type": "PostalAddress", "streetAddress": "Tulská 6A (parkovací dom Západ)", "addressLocality": "Zvolen", "postalCode": "960 01", "addressCountry": "SK"}, "geo": {"@type": "GeoCoordinates", "latitude": 48.579431, "longitude": 19.103406}, "medicalSpecialty": "PhysicalTherapy", "areaServed": "Zvolen", "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday"], "opens": "07:00", "closes": "12:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday"], "opens": "12:30", "closes": "15:30"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": "Wednesday", "opens": "12:00", "closes": "18:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": "Thursday", "opens": "07:00", "closes": "18:00"}]}]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Mulish:wght@400;600;700;800&display=swap" rel="stylesheet">
 <style>
@@ -407,7 +416,7 @@ nav.innerHTML=menu.map(([id,t])=>`<a href="#${id}" data-id="${id}">${t}</a>`).jo
 const cur=document.getElementById('cur');
 
 function show(){
- let id=location.hash.slice(1)||'uvod';
+ let id=location.hash.slice(1)||document.documentElement.dataset.start||'uvod';
  if(!menu.some(m=>m[0]===id))id='uvod';
  document.querySelectorAll('.view').forEach(v=>v.classList.remove('on'));
  if(br[id]){document.getElementById('pob').innerHTML=T(br[id]);document.getElementById('v-pobocka').classList.add('on');try{localStorage.setItem('unireha-pobocka',id)}catch(e){}}
@@ -417,6 +426,8 @@ function show(){
  if(p&&br[p]&&id!=='uvod'&&!br[id]){cur.innerHTML=`<span class="dot"></span>Vaša pobočka: <b>${br[p].name}</b> <a href="#${p}">kontakt a hodiny</a> <button type="button" id="chg">zmeniť pobočku</button>`;document.getElementById('chg').onclick=()=>{location.hash='uvod'}}
  else if(br[id]){const o=id==='krupina'?'zvolen':'krupina';cur.innerHTML=`<span class="dot"></span>Prezeráte pobočku <b>${br[id].name}</b> <a href="#${o}">prepnúť na ${br[o].name}</a>`}
  else cur.innerHTML='';
+ const tt={uvod:'Unireha – rehabilitácia a fyzioterapia Krupina a Zvolen',krupina:'Rehabilitácia Krupina – Unireha | hodiny, kontakt',zvolen:'Rehabilitácia Zvolen – Unireha | hodiny, kontakt',sluzby:'Služby – Unireha Krupina a Zvolen',liecba:'Liečebné postupy – Unireha Krupina a Zvolen',cennik:'Cenník – Unireha Krupina a Zvolen'};
+ if(tt[id])document.title=tt[id];
  window.scrollTo(0,0);
 }
 window.addEventListener('hashchange',show);

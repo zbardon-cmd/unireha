@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://zbardon-cmd.github.io/unireha/sitemap.xml
