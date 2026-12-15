@@ -146,6 +146,16 @@ dl.info dd{margin:0;font-weight:700}
 .prices .p{flex:none;font-weight:800;color:var(--gd);white-space:nowrap;font-variant-numeric:tabular-nums}
 .prices .n small{display:block;color:var(--mut);font-size:14px}
 
+.tag{display:inline-block;vertical-align:middle;font:700 13px/1 Mulish,sans-serif;background:var(--gm);color:var(--gd);border-radius:99px;padding:5px 10px;margin-left:6px}
+table.sw{border-collapse:collapse;width:100%;font-size:15.5px}
+.sw th{text-align:left;font-size:13.5px;color:var(--mut);font-weight:700;padding:8px 10px;border-bottom:2px solid var(--gm)}
+.sw td{padding:10px;border-bottom:1px solid var(--line);vertical-align:top}
+.sw td:first-child{font-weight:700}
+.sw td:last-child{font-weight:800;color:var(--gd);white-space:nowrap;text-align:right}.sw th:last-child{text-align:right}
+@media(max-width:700px){.sw thead{display:none}.sw tr{display:grid;padding:10px 0;border-bottom:1px solid var(--line)}.sw td{display:flex;justify-content:space-between;gap:12px;border:0;padding:3px 0;text-align:right!important}.sw td::before{content:attr(data-l);color:var(--mut);font-weight:400;text-align:left}.sw td:first-child{font-size:17px}.sw td:first-child::before{content:none}}
+.dev{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,22em),1fr));gap:18px;margin-top:24px}
+.dev .card{border-color:var(--gm)}
+.dev .card .tag{margin:0 0 10px}
 /* objednanie */
 .order{margin-top:16px;border-radius:calc(var(--r) + 4px);overflow:hidden;box-shadow:var(--sh);border:1px solid var(--line);background:#fff;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1.4fr)}
 .order .main{background:#35534a;color:#fff;padding:clamp(22px,3.6vw,42px)}
@@ -167,6 +177,7 @@ footer{padding:24px 0 34px;font-size:14px;color:var(--mut);text-align:center}
 @media(prefers-reduced-motion:no-preference){.view.on{animation:in .35s ease-out}@keyframes in{from{opacity:0;transform:translateY(6px)}}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 </style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
 <body>
 <header class="wrap">
@@ -249,6 +260,11 @@ footer{padding:24px 0 34px;font-size:14px;color:var(--mut);text-align:center}
       <li>aplikácie na báze polydioxanónových vlákien pri liečbe kĺbov a chrbtice</li>
       <li>liečebný kineziotejping chrbtice, končatín a vybraných svalových skupín</li></ul></div>
   </div>
+  <h2 style="margin-top:36px">Nové prístroje v ambulancii</h2>
+  <div class="dev" style="margin-top:0">
+    <div class="card"><span class="tag">Novinka</span><h3>ShockWave Dual Power</h3><p>Bezbolestná rázová vlna s diatermiou pri bolestiach chrbta, kĺbov a svalov – napríklad pri pätovej ostrohe, tenisovom lakti, zamrznutom ramene či bolestiach kolena.</p><div class="btns"><a class="btn o" href="#liecba">Viac o liečbe</a><a class="btn o" href="#cennik">Ceny</a></div></div>
+    <div class="card"><span class="tag">Novinka</span><h3>Limfa Therapy</h3><p>Prístroj na stimuláciu buniek pri zápale, opuchu a bolesti, na hojenie zlomenín a obnovu kostí a mäkkých tkanív.</p><div class="btns"><a class="btn o" href="#liecba">Viac o liečbe</a><a class="btn o" href="#cennik">Ceny</a></div></div>
+  </div>
   <h2 style="margin-top:36px">Ako liečba prebieha</h2>
   <div class="cols">
     <div>
@@ -275,13 +291,19 @@ footer{padding:24px 0 34px;font-size:14px;color:var(--mut);text-align:center}
 <!-- CENNÍK -->
 <section class="view" id="v-cennik"><div class="panel">
   <span class="eyebrow">Cenník výkonov</span>
-  <h1>Ceny výkonov a procedúr</h1>
-  <p class="lead" style="margin-bottom:24px">Ceny platia pre obe pobočky – Krupinu aj Zvolen.</p>
+  <h1>Ceny procedúr</h1>
+  <p class="lead" style="margin-bottom:24px">Ceny platia pre obe pobočky – Krupinu aj Zvolen. Masáže poskytujeme len v Krupine.</p>
   <div class="cols">
-    <div class="card"><h3>Vyšetrenia a liečba</h3><ul class="prices" id="c1"></ul></div>
+    <div class="card"><h3>Procedúry</h3><ul class="prices" id="c1"></ul></div>
     <div style="display:grid;gap:18px;align-content:start">
-      <div class="card"><h3>Masáže</h3><ul class="prices" id="c2"></ul></div>
-          </div>
+      <div class="card"><h3>Limfa Therapy</h3><ul class="prices" id="c3"></ul></div>
+      <div class="card"><h3>Masáže <span class="tag">len Krupina</span></h3><ul class="prices" id="c2"></ul></div>
+    </div>
+  </div>
+  <div class="card" style="margin-top:var(--gap)">
+    <h3>Bezbolestné rázové vlny s diatermiou ShockWave Dual Power</h3>
+    <p class="note">Cena za jedno sedenie. Pri dvoch hodnotách platí prvá pre kratšie ošetrenie (15 min) a druhá pre dlhšie (30 min).</p>
+    <div class="scroll"><table class="sw stack"><thead><tr><th>Diagnóza</th><th>Čas</th><th>Lokalita</th><th>Opakovanie</th><th>Počet sedení</th><th>Cena</th></tr></thead><tbody id="c4"></tbody></table></div>
   </div>
 </div></section>
 
@@ -303,10 +325,12 @@ footer{padding:24px 0 34px;font-size:14px;color:var(--mut);text-align:center}
 
 <script>
 {
-const svc=[['Liečebný telocvik','liecba'],['Elektroliečba','liecba'],['Magnetoterapia','liecba'],['Ultrazvuk','liecba'],['Zábaly','liecba'],['Laseroterapia','liecba'],['Masáže','cennik'],['Svetloliečba','liecba'],['Teploliečba','liecba'],['Trakcia','liecba'],['Manipulačné techniky','liecba']];
+const svc=[['Rázová vlna ShockWave','liecba'],['Limfa Therapy','liecba'],['Liečebný telocvik','liecba'],['Elektroliečba','liecba'],['Magnetoterapia','liecba'],['Ultrazvuk','liecba'],['Zábaly','liecba'],['Laseroterapia','liecba'],['Masáže','cennik'],['Svetloliečba','liecba'],['Teploliečba','liecba'],['Trakcia','liecba'],['Manipulačné techniky','liecba']];
 document.getElementById('svc').innerHTML=svc.map(([s,h])=>`<li><a href="#${h}">${s}</a></li>`).join('');
 
 const proc=[
+['Rázová vlna s diatermiou – ShockWave Dual Power <span class="tag">novinka</span>','Bezbolestné ošetrenie, ktoré kombinuje rázovú vlnu s diatermiou – dve terapeutické energie súčasne. Zameriava sa na príčinu bolesti, ktorá často vzniká inde, ako sa prejavuje, a urýchľuje regeneráciu aj pri dlhotrvajúcich chronických bolestiach kĺbov a svalov.</p><p style="margin-top:12px"><b>Využitie:</b> pätová ostroha a bolesti päty, chronické a akútne bolesti chrbta (lumbalgia, pubalgia, cervikalgia), bolesti ramena (adhezívna kapsulitída), karpálny tunel, bolesť lakťa – tenisový a golfový lakeť, bolesti kolena, pooperačné stavy (ACL), artritída a podvrtnutie členka.</p><p style="margin-top:12px">Ceny podľa diagnózy nájdete v <a href="#cennik">cenníku</a>.'],
+['Limfa Therapy – stimulácia buniek <span class="tag">novinka</span>','Medicínsky prístroj na stimuláciu buniek (zdravotnícka pomôcka triedy IIa) zameraný na zápal, opuch a bolesť a na obnovu kostí, spojivových a neuromuskulárnych tkanív.</p><p style="margin-top:12px"><b>Využitie:</b> hojenie zlomenín, chronická bolesť kĺbov, osteoartróza kolena, osteoporóza, športové zranenia a zápaly šliach, fibromyalgia, osteoartikulárne ochorenia a syndróm karpálneho tunela.</p><p style="margin-top:12px">Ceny nájdete v <a href="#cennik">cenníku</a>.'],
 ['Manipulačná liečba','Liečebná metóda, pri ktorej manuálne napravenie nesprávne uložených a postihnutých kĺbov, najmä chrbtice, pôsobí aj na nervový systém. Zahŕňa súbor techník založených na prirodzenom pohybe častí tela riadenom terapeutom, ktoré umožňujú nastaviť kĺby, nekĺbové kostné spojenia aj svaly.</p><p style="margin-top:12px">Telo je každý deň zaťažené nerovnomerne a po preťažení niektorých svalových skupín vzniká spazmus (svalový kŕč), ktorý spôsobí ťahanie, vybočenie či inú deformáciu na úrovni svalov, šliach a kĺbov. Blokády pritom nespôsobujú len stuhnutie svalstva, ale môžu ovplyvniť aj orgány.</p><p style="margin-top:12px">Pri blokádach krčnej chrbtice sa objavujú bolesti a točenie hlavy, pocity neistoty, nevoľnosť, tlak za očami, horšie videnie či napätie v šiji. V hrudnej chrbtici bolesti vystreľujú pozdĺž rebier na prednú stenu hrudníka, najmä pri nádychu. Pri bedrovej chrbtici sú to bolesti v krížoch s vyžarovaním do končatín, slabín a brucha.'],
 ['Liečebný telocvik (LTV)','Zlepšuje vzájomné polohy segmentov tela a celkové držanie tela, pohyblivosť chrbtice a kĺbov, nacvičuje správne pohybové stereotypy pri bolestiach pohybového aparátu, poúrazových a pooperačných stavoch, posilňuje svalstvo a zlepšuje celkovú kondíciu. Skúsení fyzioterapeuti pri ňom využívajú rôzne moderné metodiky a postupy.'],
 ['Fyzikálna liečba – elektroliečba','Využíva liečebný účinok rôznych foriem energie pomocou moderných elektroliečebných prístrojov. Zlepšuje prekrvenie a výživu tkanív, urýchľuje hojenie a regeneráciu a má protibolestivý účinok.'],
@@ -314,16 +338,18 @@ const proc=[
 ['Magnetoterapia','Využíva priaznivý vplyv elektromagnetického poľa na organizmus, má výrazný regeneračný a analgetický efekt a zlepšuje prekrvenie a výživu postihnutého miesta. Je vhodná pri chronických bolestiach pohybového ústrojenstva, osteoporóze, opuchoch, reumatických bolestiach a poúrazových stavoch, urýchľuje aj hojenie zlomenín. Nepodáva sa tehotným, ľuďom s kardiostimulátorom a pri zhubných nádoroch s metastázami.'],
 ['Ultrazvuková terapia','Ultrazvuk pôsobí mechanickým vlnením (mikromasáž, kmitočet 1 alebo 3 MHz). V tkanivách, hlavne vo svalstve, vyvoláva prehriatie, ktoré zmierňuje napätie svalov a uvoľňuje bolesť. Pôsobí na všetky štruktúry okrem kostí.'],
 ['Blokády bolestivých bodov anestetikami','Reflexná terapia.'],
-['Laseroterapia a liečba polarizovaným svetlom','Laser patrí medzi procedúry svetloliečby. Využíva biostimulačný efekt lúča, ktorý urýchľuje regeneráciu tkanív a aktivuje činnosť buniek. Indikuje sa hlavne pri ochoreniach svalov, kostí, kĺbov a šliach. Vlnová dĺžka lúča je 810 nm. Pri poruchách pohybového aparátu a poraneniach využívame aj výkonné polarizované polychrómne svetlo – Biolampu II.']];
+['Laseroterapia a liečba polarizovaným svetlom','Laser patrí medzi procedúry svetloliečby. Využíva biostimulačný efekt lúča, ktorý urýchľuje regeneráciu tkanív a aktivuje činnosť buniek. Indikuje sa hlavne pri ochoreniach svalov, kostí, kĺbov a šliach. Používame vysokovýkonný laser 4. triedy. Pri poruchách pohybového aparátu a poraneniach využívame aj výkonné polarizované polychrómne svetlo – Biolampu II.']];
 const pr=document.getElementById('proc');
 pr.innerHTML=proc.map(([t,d])=>`<details><summary>${t}</summary><div class="body"><p>${d}</p></div></details>`).join('');
 document.getElementById('openall').onclick=()=>pr.querySelectorAll('details').forEach(d=>d.open=true);
 document.getElementById('closeall').onclick=()=>pr.querySelectorAll('details').forEach(d=>d.open=false);
 
 const row=([n,p,s])=>`<li><span class="n">${n}${s?`<small>${s}</small>`:''}</span><span class="l" aria-hidden="true"></span><span class="p">${p}</span></li>`;
-document.getElementById('c1').innerHTML=[
-['Lekárske vyšetrenie – komplexné','15,00 €','trvanie 30 min'],['Liečba biodermálnymi niťami Myson','5,00 €','kĺby, chrbtica – 1 ks'],['Manipulačný zákrok','10,00 €','napravenie chrbtice'],['Laseroterapia','10,00 €','810 nm'],['Elektroterapia','5,00 €','všetky druhy aj Microcurrent'],['Ultrazvuk a teploliečba','5,00 €'],['Individuálna LTV','12,00 €','do 20 min, špeciálne techniky, senzomotorická liečba'],['Obstrek chrbtice','15,00 €'],['Kineziotejping – liečebný','6,00 €'],['Kúra s lávovými kameňmi alebo bankovanie','6,00 €'],['Výpis zo zdravotnej dokumentácie','10,00 €','na žiadosť, aj vydanie duplikátu']].map(row).join('');
-document.getElementById('c2').innerHTML=[['Masáž celotelová','30,00 €','35 min'],['Masážne kreslo','6,00 €']].map(row).join('');
+document.getElementById('c1').innerHTML=[['Bankovanie','15 €'],['LTV – liečebný telocvik','15 €','20 min'],['Mäkké techniky','20 €','20 min'],['Tejpovanie','6 €'],['Elektroliečba','6 €'],['Ultrazvuk','6 €'],['Magnetoterapia','7 €'],['Biolampa','5 €'],['Laser','1 € / min','vysokovýkonný laser 4. triedy'],['Lavaterm','8 €'],['Motodlaha – prenájom','10 € / deň']].map(row).join('');
+document.getElementById('c3').innerHTML=[['Ošetrenie do 70 min','25 €'],['Ošetrenie 70 min a viac','35 €']].map(row).join('');
+document.getElementById('c2').innerHTML=[['Masáž celotelová','30 €','35 min'],['Masážne kreslo','6 €']].map(row).join('');
+const sw=[['Pätová ostroha','15 / 30 min','1/2','2× týždenne','3–5','25 € / 40 €'],['Karpálny tunel','15 / 30 min','1/2','1× týždenne','4','25 € / 40 €'],['Svalové a šľachové zranenia','15 / 30 min','1/2','3× týždenne','3','25 € / 40 €'],['Podvrtnutie členka','15 / 30 min','1/2','2× týždenne','3–4','25 € / 40 €'],['Trochanterická burzitída','15 / 30 min','1/2','1× týždenne','4','25 € / 40 €'],['Epikondylitída','15 / 30 min','1/2','1× týždenne','4','25 € / 40 €'],['Zamrznuté rameno','15 / 30 min','1/2','1× týždenne','4','25 € / 40 €'],['Kalcifikácia m. supraspinatus','15 / 30 min','1/2','1× týždenne','4','25 € / 40 €'],['Lumbalgia','15 min','1','1–2× týždenne','4','25 €'],['Bolesti kolena','15 / 30 min','1/2','1–2× týždenne','4','25 € / 40 €'],['Celulitída','30 min','1','2× týždenne','8–10','40 €'],['Jazvy a strie','15 min','1','2× týždenne','8–10','25 €']];
+document.getElementById('c4').innerHTML=sw.map(r=>`<tr>${r.map(c=>`<td>${c}</td>`).join('')}</tr>`).join('');
 
 const D=t=>`<span class="dop">doplniť${t?': '+t:''}</span>`;
 const br={
