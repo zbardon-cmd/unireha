@@ -147,6 +147,9 @@ dl.info dd{margin:0;font-weight:700}
 .prices .n small{display:block;color:var(--mut);font-size:14px}
 
 .tag{display:inline-block;vertical-align:middle;font:700 13px/1 Mulish,sans-serif;background:var(--gm);color:var(--gd);border-radius:99px;padding:5px 10px;margin-left:6px}
+.proc summary .tag{flex:none;margin-left:auto;white-space:nowrap}
+.proc summary .tag+*{margin-left:0}
+.proc summary:has(.tag)::after{margin-left:0}
 table.sw{border-collapse:collapse;width:100%;font-size:15.5px}
 .sw th{text-align:left;font-size:13.5px;color:var(--mut);font-weight:700;padding:8px 10px;border-bottom:2px solid var(--gm)}
 .sw td{padding:10px;border-bottom:1px solid var(--line);vertical-align:top}
