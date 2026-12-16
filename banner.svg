@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 370" role="img" aria-label="Harmónia pohybu a zdravia">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 370" role="img" aria-label="">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#f4faf7"/><stop offset="1" stop-color="#dbe9e2"/>
@@ -23,13 +23,8 @@
     <path d="M30 222 C170 150 270 270 410 205 S640 120 760 168" stroke="url(#w2)" stroke-width="2"/>
     <path d="M30 244 C170 180 280 290 420 230 S640 150 760 196" stroke="url(#w1)" stroke-width="1.5"/>
   </g>
-  <g fill="#4a6e64" opacity=".55">
-    <circle cx="560" cy="120" r="5"/><circle cx="560" cy="142" r="6"/><circle cx="560" cy="166" r="7"/><circle cx="560" cy="192" r="7.5"/><circle cx="560" cy="219" r="8"/>
+  <g fill="#fff">
+    <circle cx="610" cy="95" r="46" opacity=".55"/><circle cx="690" cy="150" r="22" opacity=".5"/><circle cx="520" cy="150" r="14" opacity=".6"/>
   </g>
-  <g fill="none" stroke="#4a6e64" stroke-width="3" opacity=".45" stroke-linecap="round">
-    <path d="M560 228 C520 220 490 190 480 150 C520 160 548 185 560 228Z"/>
-    <path d="M560 228 C600 220 630 190 640 150 C600 160 572 185 560 228Z"/>
-    <path d="M560 232 C500 236 455 215 430 180 C480 178 530 200 560 232Z"/>
-    <path d="M560 232 C620 236 665 215 690 180 C640 178 590 200 560 232Z"/>
-  </g>
+  <g fill="#8db3a3"><circle cx="655" cy="60" r="5" opacity=".5"/><circle cx="470" cy="105" r="4" opacity=".45"/><circle cx="730" cy="100" r="3" opacity=".5"/></g>
 </svg>
