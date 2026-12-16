@@ -47,12 +47,14 @@ header .top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);ali
 
 /* navigácia */
 .navbar{display:flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:6px;box-shadow:var(--sh);margin-top:4px}
-nav{display:flex;gap:2px;overflow-x:auto;flex:1;scrollbar-width:none}
+nav{display:flex;gap:2px;overflow-x:auto;flex:1 0 auto;max-width:100%;scrollbar-width:none}
+.navbar{flex-wrap:wrap}
 nav a{flex:none;text-decoration:none;color:var(--ink);padding:10px 14px;border-radius:10px;font-size:15.5px;font-weight:600;white-space:nowrap}
 nav a:hover{background:var(--gl);color:var(--gd)}
 nav a[aria-current=page]{background:var(--gm);color:var(--gd)}
-.navcta{flex:none;margin-left:auto;display:flex;flex-wrap:wrap;gap:6px}.navcta .btn{min-height:44px;padding:6px 14px;font-size:15px;white-space:nowrap;justify-content:flex-start}.cc{display:flex;flex-direction:column;line-height:1.15;text-align:left}.cc small{font-size:12px;font-weight:600;color:#dcebe5}
-@media(max-width:820px){.navbar{flex-wrap:wrap}.navcta{width:100%}.navcta .btn{flex:1 1 9.5em;justify-content:center}}
+.navcta{flex:none;margin-left:auto;display:flex;flex-wrap:wrap;gap:6px}.navcta .btn{min-height:44px;padding:6px 14px;font-size:15px;white-space:nowrap;justify-content:flex-start}.cc{display:flex;flex-direction:column;line-height:1.15;text-align:left}.pick .orto{display:block;font-size:13.5px;color:var(--mut);margin:-2px 0 4px}.cc small{font-size:12px;font-weight:600;color:#dcebe5}
+.navcta{width:100%}.navcta .btn{flex:1 1 9.5em;justify-content:center}
+@media(max-width:820px){.navcta{width:100%}.navcta .btn{flex:1 1 9.5em;justify-content:center}}
 
 /* kontext pobočky */
 .ctx{display:flex;align-items:center;flex-wrap:wrap;gap:6px 12px;margin:14px 2px 0;font-size:15px;color:var(--mut)}
@@ -95,7 +97,7 @@ ul.list{padding-left:20px;margin:0 0 14px}ul.list li{margin:6px 0}ul.list li::ma
 @media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:420px){.pick>a{grid-template-columns:minmax(0,1fr)}.pick>a i{grid-row:auto;grid-column:1;justify-self:start;margin-top:8px}}
 
-.about{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,.8fr);gap:var(--gap);align-items:start}
+.about.solo{grid-template-columns:minmax(0,1fr)}.about{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,.8fr);gap:var(--gap);align-items:start}
 .callout{border-left:4px solid var(--sage);background:var(--gl);border-radius:0 var(--r) var(--r) 0;padding:16px 20px;margin-top:8px}
 .callout p{margin:0}
 .fig{margin:0;border-radius:var(--r);overflow:hidden;background:var(--gl);border:1px solid var(--line)}
@@ -207,11 +209,11 @@ footer{padding:24px 0 34px;font-size:14px;color:var(--mut);text-align:center}
 <header class="wrap">
   <div class="top">
     <a class="brand" href="#uvod"><img src="znak.png" alt="" width="286" height="182"><span><b>UNIREHA</b><small>Harmónia pohybu a zdravia</small></span></a>
-    <div class="slides" aria-hidden="true"><img class="on" src="header_1.jpg" alt=""><img src="header_2.jpg" alt=""><img src="header_3.jpg" alt=""></div>
+    <div class="slides" aria-hidden="true"><img class="on" src="header_1.jpg" alt=""><img src="header_2.jpg" alt=""></div>
   </div>
   <div class="navbar">
     <nav id="nav" aria-label="Hlavné menu"></nav>
-    <div class="navcta"><a class="btn" href="tel:+421948124617"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg><span class="cc"><small>Krupina</small>0948 124 617</span></a><a class="btn" href="tel:+421902424620"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg><span class="cc"><small>Zvolen</small>0902 424 620</span></a></div>
+    <div class="navcta"><a class="btn" href="tel:+421948124617"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg><span class="cc"><small>Krupina</small>0948 124 617</span></a><a class="btn" href="tel:+421902424620"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg><span class="cc"><small>Zvolen</small>0902 424 620</span></a><a class="btn" href="tel:+421940234868" title="Ortopédia – objednávanie len telefonicky, pondelok a streda 9:00–10:00"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg><span class="cc"><small>Ortopédia · Po, St 9–10 h</small>0940 234 868</span></a></div>
   </div>
   <div class="ctx" id="cur" aria-live="polite"></div>
 </header>
@@ -237,11 +239,13 @@ footer{padding:24px 0 34px;font-size:14px;color:var(--mut);text-align:center}
       <div class="alt"><span>Radšej telefonicky alebo e-mailom?</span>
         <a href="tel:+421948124617"><em>Krupina</em> 0948 124 617</a>
         <a href="tel:+421902424620"><em>Zvolen</em> 0902 424 620</a>
+        <a href="tel:+421940234868"><em>Ortopédia</em> 0940 234 868</a>
+        <small class="orto">Ortopédia: objednávanie len telefonicky, v pondelok a stredu 9:00–10:00.</small>
         <a href="mailto:unireha@gmail.com"><em>E-mail</em> unireha@gmail.com</a></div>
     </div>
   </div>
 
-  <div class="panel about">
+  <div class="panel about solo">
     <div>
       <h2>Vitajte na mieste, kde pomôžeme vášmu zdraviu</h2>
       <p>Podľa svetových lekárskych štatistík má väčšina ľudskej populácie problémy, ktoré sa dajú liečiť na pracoviskách rehabilitácie a alternatívnej medicíny. Keď sa neliečia, mnohokrát sa menia na trvalé zdravotné komplikácie.</p>
@@ -250,9 +254,6 @@ footer{padding:24px 0 34px;font-size:14px;color:var(--mut);text-align:center}
       <p>Špecializujeme sa na bolesti chrbtice, kĺbov a svalového systému a na liečbu poúrazových stavov.</p>
       <div class="callout"><p><b>Vážení pacienti,</b> ak vás alebo vašich blízkych trápia bolesti chrbtice a končatín, reumatické ochorenie, porucha hybnosti, ochrnutie či tŕpnutie končatín, chronická únava alebo ťažkosti po úraze či operácii, radi vás privítame v našom zariadení.</p></div>
     </div>
-    <figure class="fig">
-      <img src="postavy.jpg" alt="Modely ľudského tela" width="326" height="459">
-    </figure>
   </div>
 
   <div class="panel">
@@ -307,7 +308,7 @@ footer{padding:24px 0 34px;font-size:14px;color:var(--mut);text-align:center}
 <section class="view" id="v-liecba"><div class="panel">
   <span class="eyebrow">Liečebné postupy a procedúry</span>
   <h1>Čo vám v ambulancii ponúkame</h1>
-  <div class="thumbs"><img src="foto-kamene.jpg" alt="Teploliečba lávovými kameňmi"><img src="foto-laser.jpg" alt="Laseroterapia"><img src="foto-vysetrenie.jpg" alt="Vyšetrenie pacienta"></div>
+  <div class="thumbs"><img src="foto-laser.jpg" alt="Laseroterapia"><img src="foto-vysetrenie.jpg" alt="Vyšetrenie pacienta"></div>
   <div class="sechead" style="margin-bottom:6px"><p style="margin:0">Kliknutím na procedúru zobrazíte jej popis.</p><div class="tools"><button type="button" id="openall">Rozbaliť všetko</button><button type="button" id="closeall">Zbaliť všetko</button></div></div>
   <div class="proc" id="proc"></div>
 </div></section>
@@ -334,8 +335,8 @@ footer{padding:24px 0 34px;font-size:14px;color:var(--mut);text-align:center}
 <section class="order" aria-labelledby="ord">
   <div class="main">
     <h2 id="ord">Objednajte sa k nám</h2>
-    <p>Máte záujem o naše služby, chcete nás navštíviť alebo si rezervovať termín? Zavolajte nám alebo napíšte e-mail.</p>
-    <div class="btns"><a class="btn w" href="tel:+421948124617">Krupina 0948 124 617</a><a class="btn w" href="tel:+421902424620">Zvolen 0902 424 620</a><a class="btn w" href="mailto:unireha@gmail.com">unireha@gmail.com</a></div>
+    <p>Máte záujem o naše služby, chcete nás navštíviť alebo si rezervovať termín? Zavolajte nám alebo napíšte e-mail. Na ortopédiu sa objednáva len telefonicky, v pondelok a stredu 9:00–10:00.</p>
+    <div class="btns"><a class="btn w" href="tel:+421948124617">Krupina 0948 124 617</a><a class="btn w" href="tel:+421902424620">Zvolen 0902 424 620</a><a class="btn w" href="tel:+421940234868">Ortopédia 0940 234 868</a><a class="btn w" href="mailto:unireha@gmail.com">unireha@gmail.com</a></div>
     <div class="ins"><span>Zmluvné zdravotné poisťovne</span><div><img src="logo_vzp.png" alt="Všeobecná zdravotná poisťovňa"><img src="logo_dovera.png" alt="Dôvera"><img src="logo_union.png" alt="Union"></div></div>
   </div>
   <div class="br">
@@ -357,7 +358,7 @@ const proc=[
 ['Manipulačná liečba','Liečebná metóda, pri ktorej manuálne napravenie nesprávne uložených a postihnutých kĺbov, najmä chrbtice, pôsobí aj na nervový systém. Zahŕňa súbor techník založených na prirodzenom pohybe častí tela riadenom terapeutom, ktoré umožňujú nastaviť kĺby, nekĺbové kostné spojenia aj svaly.</p><p style="margin-top:12px">Telo je každý deň zaťažené nerovnomerne a po preťažení niektorých svalových skupín vzniká spazmus (svalový kŕč), ktorý spôsobí ťahanie, vybočenie či inú deformáciu na úrovni svalov, šliach a kĺbov. Blokády pritom nespôsobujú len stuhnutie svalstva, ale môžu ovplyvniť aj orgány.</p><p style="margin-top:12px">Pri blokádach krčnej chrbtice sa objavujú bolesti a točenie hlavy, pocity neistoty, nevoľnosť, tlak za očami, horšie videnie či napätie v šiji. V hrudnej chrbtici bolesti vystreľujú pozdĺž rebier na prednú stenu hrudníka, najmä pri nádychu. Pri bedrovej chrbtici sú to bolesti v krížoch s vyžarovaním do končatín, slabín a brucha.'],
 ['Liečebný telocvik (LTV)','Zlepšuje vzájomné polohy segmentov tela a celkové držanie tela, pohyblivosť chrbtice a kĺbov, nacvičuje správne pohybové stereotypy pri bolestiach pohybového aparátu, poúrazových a pooperačných stavoch, posilňuje svalstvo a zlepšuje celkovú kondíciu. Skúsení fyzioterapeuti pri ňom využívajú rôzne moderné metodiky a postupy.'],
 ['Fyzikálna liečba – elektroliečba','Využíva liečebný účinok rôznych foriem energie pomocou moderných elektroliečebných prístrojov. Zlepšuje prekrvenie a výživu tkanív, urýchľuje hojenie a regeneráciu a má protibolestivý účinok.'],
-['Teploliečba','Termoterapia pôsobí na organizmus tepelnými podnetmi. Nosičom tepla môže byť pevná, tekutá alebo plynná látka. U nás používame lávové kamene, Lavaterm aj peloid (rašelinu). Nahriate tkanivá sa lepšie prekrvia, uvoľnia a zmierni sa ich bolestivosť.'],
+['Teploliečba','Termoterapia pôsobí na organizmus tepelnými podnetmi. Nosičom tepla môže byť pevná, tekutá alebo plynná látka. U nás používame peloid (rašelinu). Nahriate tkanivá sa lepšie prekrvia, uvoľnia a zmierni sa ich bolestivosť.'],
 ['Magnetoterapia','Využíva priaznivý vplyv elektromagnetického poľa na organizmus, má výrazný regeneračný a analgetický efekt a zlepšuje prekrvenie a výživu postihnutého miesta. Je vhodná pri chronických bolestiach pohybového ústrojenstva, osteoporóze, opuchoch, reumatických bolestiach a poúrazových stavoch, urýchľuje aj hojenie zlomenín. Nepodáva sa tehotným, ľuďom s kardiostimulátorom a pri zhubných nádoroch s metastázami.'],
 ['Ultrazvuková terapia','Ultrazvuk pôsobí mechanickým vlnením (mikromasáž, kmitočet 1 alebo 3 MHz). V tkanivách, hlavne vo svalstve, vyvoláva prehriatie, ktoré zmierňuje napätie svalov a uvoľňuje bolesť. Pôsobí na všetky štruktúry okrem kostí.'],
 ['Blokády bolestivých bodov anestetikami','Reflexná terapia.'],
@@ -368,7 +369,7 @@ document.getElementById('openall').onclick=()=>pr.querySelectorAll('details').fo
 document.getElementById('closeall').onclick=()=>pr.querySelectorAll('details').forEach(d=>d.open=false);
 
 const row=([n,p,s])=>`<li><span class="n">${n}${s?`<small>${s}</small>`:''}</span><span class="l" aria-hidden="true"></span><span class="p">${p}</span></li>`;
-document.getElementById('c1').innerHTML=[['Bankovanie','15 €'],['LTV – liečebný telocvik','15 €','20 min'],['Mäkké techniky','20 €','20 min'],['Tejpovanie','6 €'],['Elektroliečba','6 €'],['Ultrazvuk','6 €'],['Magnetoterapia','7 €'],['Biolampa','5 €'],['Laser','1 € / min','vysokovýkonný laser 4. triedy'],['Lavaterm','8 €'],['Motodlaha – prenájom','10 € / deň','objednanie: <a href="tel:+421904620860">0904 620 860</a>']].map(row).join('');
+document.getElementById('c1').innerHTML=[['Bankovanie','15 €'],['LTV – liečebný telocvik','15 €','20 min'],['Mäkké techniky','20 €','20 min'],['Tejpovanie','6 €'],['Elektroliečba','6 €'],['Ultrazvuk','6 €'],['Magnetoterapia','7 €'],['Biolampa','5 €'],['Laser','1 € / min','vysokovýkonný laser 4. triedy'],['Motodlaha – prenájom','10 € / deň','objednanie: <a href="tel:+421904620860">0904 620 860</a>']].map(row).join('');
 document.getElementById('c3').innerHTML=[['Ošetrenie do 70 min','25 €'],['Ošetrenie 70 min a viac','35 €']].map(row).join('');
 const sw=[['Pätová ostroha','15 / 30 min','1/2','2× týždenne','3–5','25 € / 40 €'],['Karpálny tunel','15 / 30 min','1/2','1× týždenne','4','25 € / 40 €'],['Svalové a šľachové zranenia','15 / 30 min','1/2','3× týždenne','3','25 € / 40 €'],['Podvrtnutie členka','15 / 30 min','1/2','2× týždenne','3–4','25 € / 40 €'],['Trochanterická burzitída','15 / 30 min','1/2','1× týždenne','4','25 € / 40 €'],['Epikondylitída','15 / 30 min','1/2','1× týždenne','4','25 € / 40 €'],['Zamrznuté rameno','15 / 30 min','1/2','1× týždenne','4','25 € / 40 €'],['Kalcifikácia m. supraspinatus','15 / 30 min','1/2','1× týždenne','4','25 € / 40 €'],['Lumbalgia','15 min','1','1–2× týždenne','4','25 €'],['Bolesti kolena','15 / 30 min','1/2','1–2× týždenne','4','25 € / 40 €'],['Celulitída','30 min','1','2× týždenne','8–10','40 €'],['Jazvy a strie','15 min','1','2× týždenne','8–10','25 €']];
 document.getElementById('c4').innerHTML=sw.map(r=>`<tr>${r.map(c=>`<td>${c}</td>`).join('')}</tr>`).join('');
