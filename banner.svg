@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 370" role="img" aria-label="Harmónia pohybu a zdravia">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f4faf7"/><stop offset="1" stop-color="#dbe9e2"/>
+    </linearGradient>
+    <linearGradient id="w1" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8db3a3" stop-opacity=".15"/><stop offset=".5" stop-color="#8db3a3" stop-opacity=".55"/><stop offset="1" stop-color="#4a6e64" stop-opacity=".35"/>
+    </linearGradient>
+    <linearGradient id="w2" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#4a6e64" stop-opacity=".1"/><stop offset="1" stop-color="#35534a" stop-opacity=".6"/>
+    </linearGradient>
+    <radialGradient id="sun" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#fff" stop-opacity=".95"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="780" height="370" fill="url(#bg)"/>
+  <circle cx="560" cy="120" r="190" fill="url(#sun)"/>
+  <path d="M0 250 C140 190 250 300 390 240 S640 170 780 215 V370 H0Z" fill="#8db3a3" opacity=".22"/>
+  <path d="M0 285 C160 240 270 330 420 285 S650 230 780 262 V370 H0Z" fill="#4a6e64" opacity=".22"/>
+  <path d="M0 320 C170 290 300 360 450 325 S660 290 780 305 V370 H0Z" fill="#35534a" opacity=".28"/>
+  <g fill="none" stroke-linecap="round">
+    <path d="M30 200 C170 120 260 250 400 180 S640 90 760 140" stroke="url(#w1)" stroke-width="3"/>
+    <path d="M30 222 C170 150 270 270 410 205 S640 120 760 168" stroke="url(#w2)" stroke-width="2"/>
+    <path d="M30 244 C170 180 280 290 420 230 S640 150 760 196" stroke="url(#w1)" stroke-width="1.5"/>
+  </g>
+  <g fill="#4a6e64" opacity=".55">
+    <circle cx="560" cy="120" r="5"/><circle cx="560" cy="142" r="6"/><circle cx="560" cy="166" r="7"/><circle cx="560" cy="192" r="7.5"/><circle cx="560" cy="219" r="8"/>
+  </g>
+  <g fill="none" stroke="#4a6e64" stroke-width="3" opacity=".45" stroke-linecap="round">
+    <path d="M560 228 C520 220 490 190 480 150 C520 160 548 185 560 228Z"/>
+    <path d="M560 228 C600 220 630 190 640 150 C600 160 572 185 560 228Z"/>
+    <path d="M560 232 C500 236 455 215 430 180 C480 178 530 200 560 232Z"/>
+    <path d="M560 232 C620 236 665 215 690 180 C640 178 590 200 560 232Z"/>
+  </g>
+</svg>
